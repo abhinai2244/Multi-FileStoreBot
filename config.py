@@ -27,14 +27,14 @@ MONGO_DB_NAME = os.environ.get("MONGO_DB_NAME", "cantarellabots")
 DB_URI = MONGO_URI    # Alias for old bot.py
 DB_NAME = MONGO_DB_NAME # Alias for old bot.py
 
-# Placeholder for old bot.py
-CHANNEL_ID = 0
+# Placeholder for old bot.py 
+CHANNEL_ID = -"1006084989419
 
 # Central log channel for logging bot creations and generated links
 MAIN_LOG_CHANNEL = int(os.environ.get("MAIN_LOG_CHANNEL", ""))
 
 # Force-subscribe channel for the main bot (username without @)
-FSUB_CHANNEL = os.environ.get("FSUB_CHANNEL", "cantarellabots") 
+FSUB_CHANNEL = os.environ.get("FSUB_CHANNEL", "@Official_HDL") 
 
 # =============================================================================
 # ENCRYPTION — Used to secure bot tokens in the database
@@ -63,7 +63,7 @@ PORT = int(os.environ.get("PORT", "8080"))
 MAX_BOTS_PER_USER = int(os.environ.get("MAX_BOTS_PER_USER", "1"))
 
 # Default auto-delete time for files (in seconds, 0 = disabled)
-DEFAULT_AUTO_DELETE = int(os.environ.get("DEFAULT_AUTO_DELETE", "0"))
+DEFAULT_AUTO_DELETE = int(os.environ.get("DEFAULT_AUTO_DELETE", "30"))
 
 # Rate limiting: minimum seconds between bot creation attempts
 BOT_CREATION_COOLDOWN = int(os.environ.get("BOT_CREATION_COOLDOWN", "30"))
@@ -153,7 +153,7 @@ ABOUT_MSG = """<b>━━━━━━━━━━━━━━━━━━━━�
 │ ◈ ᴀᴜᴛᴏ-ʜɪʙᴇʀɴᴀᴛɪᴏɴ
 ╰──────────────────╯
 
-<b>ᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ</b> @cantarellabots</blockquote>"""
+<b>ᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ</b> @Im_peter_01</blockquote>"""
 
 FORCE_MSG = """<b>━━━━━━━━━━━━━━━━━━━━━
 🔒 𝗔𝗖𝗖𝗘𝗦𝗦 𝗥𝗘𝗦𝗧𝗥𝗜𝗖𝗧𝗘𝗗
